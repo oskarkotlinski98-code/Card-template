@@ -64,7 +64,7 @@
 
 
         <!--IMAGE ROW1-->
-        <Image Source="/omE.png" Grid.ColumnSpan="2" Stretch="Fill" Grid.Row="1">
+        <Image Source="/omE.png" Grid.ColumnSpan="2" Stretch="Fill" Grid.Row="1" Margin="10">
 
         </Image>
 
@@ -73,7 +73,7 @@
         <!--subinfo row 2-->
 
         <Border Grid.Row="1" Margin="0,312,0,0" BorderBrush="Black" BorderThickness="1" HorizontalAlignment="Center" VerticalAlignment="Bottom" Grid.Column="1"/>
-        <Rectangle Fill="LightGray" Height="20"  Grid.ColumnSpan ="2" Grid.Row="1" VerticalAlignment="Bottom" RadiusX="10" RadiusY="10"  />
+        <Rectangle Fill="LightGray" Height="20"  Grid.ColumnSpan ="2" Grid.Row="1" VerticalAlignment="Bottom" RadiusX="10" RadiusY="10" Margin="10,0,10,0"  />
         <TextBlock Text="NO.0001 Laugning Human, HT 5'1 WT 168lbs " TextAlignment="Center" Grid.Row="1" Grid.ColumnSpan="2" VerticalAlignment="Bottom" />
 
 
