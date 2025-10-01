@@ -8,4 +8,18 @@
     <UseWPF>true</UseWPF>
   </PropertyGroup>
 
+  <ItemGroup>
+    <None Remove="gume.jpg" />
+    <None Remove="omE.png" />
+    <None Remove="Osiss Peace.gif" />
+    <None Remove="perfect.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="gume.jpg" />
+    <Resource Include="omE.png" />
+    <Resource Include="Osiss Peace.gif" />
+    <Resource Include="perfect.png" />
+  </ItemGroup>
+
 </Project>
